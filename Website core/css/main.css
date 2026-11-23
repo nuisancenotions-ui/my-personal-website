@@ -1,0 +1,144 @@
+@font-face {
+    font-family: Snowflakes;
+    src: url(../fonts/Snowflakes.ttf);
+}
+
+@font-face {
+    font-family: League_Gothic;
+    src: url(../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf);
+}
+a {
+    cursor: url("assets/magnifying-glass-selected.png"), auto;
+}
+.suf {
+    cursor: url("assets/magatama.png"), auto;
+}
+
+
+.header-main {
+    width: 100%;
+    height: 60px;
+    background-color: #EEE9FF;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.header-main-logo {
+    width: fit-content;
+    height: 100%;
+    display: flex;
+    
+}
+
+.header-main-logo img {
+   height: 100%;
+}
+
+.header-main-nav {
+    width: fit-content;
+    height: 100%;
+    margin-left: 650px;
+}
+
+.header-main-nav ul {
+    list-style: none;
+    margin-left: 100px;
+}
+
+.header-main-nav ul li {
+    display: inline;
+    float: left;
+    margin-right: 20px;
+}
+
+.header-main-nav ul li a {
+    padding: 0 10px;
+    font-family: League_Gothic;
+    font-size: 30px;
+    color:  #df1833;
+    line-height: 60px;
+}
+
+.greet-a {
+
+    font-family: Snowflakes;
+    color: #B2AEDC;
+    font-size: 65px;
+    letter-spacing: 1.5px;
+    text-align: left;
+    border-radius: 0 1vw 1vw;
+    margin-top: 20px;
+    margin-bottom: -30px;
+    padding: 0 10px;
+}
+
+.suf {
+    position: absolute;
+    width: 500px;
+    margin-left: 800px;
+    z-index: 10;
+}
+
+.suf img {
+    opacity: 1;
+    transition: opacity 0.8s ease;
+}
+
+.suf img:hover {
+    opacity: 0;
+}
+
+.sufs {
+    position: absolute;
+    width: 500px;
+    margin-left: 800px;
+    z-index: -10;  
+}
+
+.myself {
+    font-family: League_Gothic;
+    font-size: 25px;
+    color: #df1833;
+    width: 500px;
+    position: absolute;
+    text-align: justify;
+    margin-left: 220px;
+    margin-top: 105px;
+    z-index: 10;
+}
+
+.text-box {
+    position: relative;
+    width: 800px;
+    margin-left: 60px;
+    z-index: -10;
+}
+
+.desc {
+    font-family: League_Gothic;
+    font-size: 25px;
+    color: #B2AEDC;
+    width: 1200px;
+    text-align: justify;
+    line-height: 28px;
+    word-spacing: -1px;
+    padding: 30px;
+    letter-spacing: 0.5px;
+    margin-top: 20px;
+}
+
+
+::selection {
+    background-color: #df1833;
+    color: #876ecc;
+    }
+
+body {
+
+background-image: url("assets/ffs.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
