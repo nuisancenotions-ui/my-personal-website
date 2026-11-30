@@ -1,0 +1,194 @@
+@font-face {
+    font-family: Snowflakes;
+    src: url(../fonts/Snowflakes.ttf);
+}
+
+@font-face {
+    font-family: League_Gothic;
+    src: url(../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf);
+}
+
+a {
+    cursor: url("assets/magnifying-glass-selected.png"), auto;
+}
+
+
+.header-main {
+    width: 100%;
+    height: 50px;
+    background-color: #EEE9FF;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.header-main-logo {
+    width: fit-content;
+    height: 100%;
+    display: flex;
+    
+}
+
+.header-main-logo img {
+   height: 100%;
+}
+
+.header-main-nav {
+    width: fit-content;
+    height: 100%;
+    margin-left: 650px;
+}
+
+.header-main-nav ul {
+    list-style: none;
+    margin-left: 100px;
+}
+
+.header-main-nav ul li {
+    display: inline;
+    float: left;
+    margin-right: 20px;
+}
+
+.header-main-nav ul li a {
+    padding: 0 10px;
+    font-family: League_Gothic;
+    font-size: 30px;
+    color:  #df1833;
+    line-height: 50px;
+}
+
+.playbutton{
+    position: absolute;
+    width: 120px;
+    top: 80px;
+    left: 600px;
+    z-index: 2;
+    rotate: 15deg;
+}
+
+.film {
+    position: absolute;
+    width: 120px;
+    top: 15px;
+    left: 530px;
+    z-index: 2;
+    rotate: -15deg;
+}
+
+.awards {
+    position: absolute;
+    top: 75px;
+    left: -30px;
+    z-index: 1;
+}
+
+.awards img {
+    object-fit: cover;
+    width: 1000px;
+}
+
+.awards-title {
+    position: absolute;
+    z-index: 2;
+    top: 480px;
+    left: 30px;
+}
+
+.awards-title img {
+    object-fit: cover;
+    width: 800px;
+    rotate: 7deg;
+}
+
+.experience {
+    position: absolute; 
+    top: 80px;
+    left: 700px;
+}
+
+.experience img {
+    object-fit: contain;
+    width: 550px
+}
+
+.experience2 {
+    position: absolute; 
+    top: 380px;
+    left: 700px;
+}
+
+.experience2 img {
+    object-fit: contain;
+    width: 550px
+}
+
+.skillset {
+    position: absolute; 
+    top: 680px;
+    left: 700px;
+}
+
+.skillset img {
+    object-fit: contain;
+    width: 550px
+}
+
+::selection {
+    background-color: #df1833;
+    color: #876ecc;
+    }
+
+body {
+
+background-image: url("assets/ffs.png");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+body {
+background-image: 
+url(assets/bg-clock1.png),
+url(assets/bg-clock2.png),
+url(assets/bg-clock3.png),
+url("assets/ffs.png");
+
+background-size: 
+30%,
+30%,
+30%,
+cover;
+
+background-position-x:  
+1150px, 
+100px,
+-150px,
+center;
+
+background-position-y: 
+550px,
+700px,
+-20px,
+center;
+
+background-repeat: 
+no-repeat, 
+no-repeat, 
+no-repeat,
+no-repeat;
+
+background-attachment:
+scroll,
+scroll, 
+scroll,
+fixed;
+}
+
+.footer-main {
+width: 100%;
+height: 50px;
+background-color: #EEE9FF;
+margin-top: 1000px;
+}

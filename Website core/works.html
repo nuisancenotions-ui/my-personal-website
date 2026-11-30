@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works</title>
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/works.css">
+    <link rel="icon"  type="image/x-icon" href="assets/pop.ico">
+    <script src="js/sounds.js" defer></script>
+
+<style>
+html {
+cursor: url("assets/magnifying-glass.png"),auto;
+}
+</style>
+
+</head>
+
+<body>
+    <header class="header-main">
+        <a class="header-main-logo" href="index.html">
+            <img src="assets/snow.png" alt="Home">
+        </a>
+
+        <nav class="header-main-nav">
+            <ul>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="development.html">DEVELOPMENT</a></li>
+                <li><a href="works.html">WORKS</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="portfolio-explorer">
+        <section class="folder-window" aria-label="Work categories">
+            <img class="folder-window-frame" src="assets/file-tab.png" alt="">
+
+            <div class="folder-buttons">
+                <button class="folder-button active" type="button"
+                    data-category="illustrations" aria-label="Illustrations">
+                    <img src="assets/file.png" alt="">
+                </button>
+
+                <button class="folder-button" type="button"
+                    data-category="works" aria-label="Works">
+                    <img src="assets/file.png" alt="">
+                </button>
+
+                <button class="folder-button" type="button"
+                    data-category="animations" aria-label="Animations">
+                    <img src="assets/file.png" alt="">
+                </button>
+
+                <button class="folder-button" type="button"
+                    data-category="portfolio" aria-label="Portfolio">
+                    <img src="assets/file.png" alt="">
+                </button>
+
+                <button class="folder-button" type="button"
+                    data-category="schoolworks" aria-label="Schoolworks">
+                    <img src="assets/file.png" alt="">
+                </button>
+
+                <button class="folder-button" type="button"
+                    data-category="other" aria-label="Other works">
+                    <img src="assets/file.png" alt="">
+                </button>
+            </div>
+        </section>
+
+        <section class="gallery-window" aria-label="Projects">
+
+    <h1 id="category-title">Illustrations</h1>
+
+    <img class="gallery-window-frame" src="assets/big-tab.png" alt="">
+
+    <div class="gallery-grid" id="gallery">
+    </div>
+
+    <div class="gallery-pagination">
+        <button id="previous-page" type="button" aria-label="Previous page">
+            <img src="assets/left.png" alt="">
+        </button>
+
+        <span id="page-number">1 / 1</span>
+
+        <button id="next-page" type="button" aria-label="Next page">
+            <img src="assets/right.png" alt="">
+        </button>
+    </div>
+
+</section>
+    </main>
+
+    <div class="preview-modal" id="preview-modal" aria-hidden="true">
+        <div class="preview-box" role="dialog" aria-modal="true" aria-labelledby="preview-title">
+            <button class="preview-close" id="preview-close" type="button"
+                aria-label="Close preview">×</button>
+            <h2 id="preview-title"></h2>
+            <img id="preview-image" src="" alt="">
+            <video id="preview-video" controls>
+            </video>
+            <p id="preview-description"></p>
+            <a id="preview-link" href="#" target="_blank" rel="noopener" hidden>
+                Link to Video
+            </a>
+        </div>
+    </div>
+
+
+<div class="text-box">
+    <img src="assets/text-box.png" alt="">
+    <p class="desc">This is where all my creative portfolios go.</p>
+</div>
+
+<footer class="footer-main">
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
