@@ -181,6 +181,61 @@ background-color: #EEE9FF;
 margin-top: 100px;
 }
 
+@media (max-width: 1000px)
+{header-main {height:auto; min-height; 50px;
+              alighn-items: center; gap: 8px; padding: 4px 12px;}
+ .header-main-logo {
+    flex: 0 0 auto;
+    height: 44px;
+}
+
+.header-main-nav {
+    width: auto;
+    height: auto;
+    margin-left: auto;
+    min-width: 0;
+}
+
+.header-main-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.header-main-nav ul li {
+    display: block;
+    float: none;
+    margin: 0;
+}
+
+.header-main-nav ul li a {
+    display: block;
+    padding: 0 5px;
+    font-size: clamp(20px, 3vw, 27px);
+    line-height: 42px;
+    white-space: nowrap;
+}
+
+.footer-main {
+    height: auto;
+    min-height: 44px;
+    margin-top: 50px;
+    padding: 8px 12px;
+}
+
+.footer-main-text {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 23px;
+}
+
+
+
 .footer-main-text {
 font-family: League_Gothic;
 font-size: 30px;
