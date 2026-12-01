@@ -175,6 +175,98 @@ scroll,
 fixed;
 }
 
+@media (max-width: 1000px) { .contact { position: relative; top: auto; left: auto; margin: 18px 4vw; font-size: clamp(36px, 6vw, 50px); }
+
+.tab {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(900px, 96vw);
+    margin: 12px auto;
+}
+
+.tab img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.squeeze {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(250px, 55vw);
+    margin: 10px auto 20px;
+}
+
+.squeeze img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.discord, .facebook, .artstation, .linkedin, .email {
+    position: relative;
+    top: auto;
+    left: auto;
+    display: inline-block;
+    width: clamp(58px, 11vw, 90px);
+    margin: 12px clamp(8px, 3vw, 24px);
+    vertical-align: middle;
+}
+
+.discord img, .facebook img, .artstation img,
+.linkedin img, .email img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+body:has(.contact) {
+    text-align: center;
+}
+
+.contact {
+    text-align: left;
+}
+
+.footer-main {
+    margin-top: 35px;
+}
+
+@media (max-width: 600px) { .header-main { flex-direction: column; justify-content: center; padding: 6px 8px 8px; }
+
+.header-main-logo {
+    height: 38px;
+    justify-content: center;
+}
+
+.header-main-nav {
+    width: 100%;
+    margin: 0;
+}
+
+.header-main-nav ul {
+    justify-content: center;
+    gap: 0 5px;
+}
+
+.header-main-nav ul li a {
+    font-size: clamp(17px, 4.5vw, 22px);
+    line-height: 34px;
+    padding: 0 4px;
+}
+
+.footer-main {
+    min-height: 40px;
+    padding: 7px;
+}
+
+.footer-main-text {
+    font-size: 19px;
+}
+
+
 .footer-main {
 width: 100%;
 height: 200px;
