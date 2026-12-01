@@ -232,6 +232,78 @@ scroll,
 fixed;
 }
 
+@media (max-width: 1000px) { 
+
+.greet, .learn { position: relative; top: auto; left: auto; margin: 18px 4vw 10px; font-size: clamp(36px, 6vw, 50px); }
+
+.about1 {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(360px, 70vw);
+    margin: 12px auto;
+    rotate: 4deg;
+}
+
+.about1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.text-box2 {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(800px, 94vw);
+    min-height: 0;
+    margin: 20px auto;
+    padding: 24px clamp(18px, 5vw, 48px);
+    z-index: 1;
+}
+
+.text-box2 > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    z-index: -1;
+}
+
+.about-desc, .about-desc2, .about-desc3 {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin: 0 0 18px;
+    font-size: clamp(18px, 2.5vw, 23px);
+    line-height: 1.4;
+}
+
+.about-desc3 {
+    margin-bottom: 0;
+}
+
+.elementary, .highschool {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: min(700px, 94vw);
+    margin: 18px auto;
+}
+
+.elementary img, .highschool img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-main {
+    margin-top: 35px;
+}
+
+
 .footer-main {
 width: 100%;
 height: 50px;
