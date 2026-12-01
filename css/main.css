@@ -181,7 +181,9 @@ background-color: #EEE9FF;
 margin-top: 100px;
 }
 
-@media (max-width: 1000px) { .greet-a { font-size: clamp(36px, 6vw, 50px); margin: 12px 0 0; }
+@media (max-width: 1000px) { 
+    
+.greet-a { font-size: clamp(36px, 6vw, 50px); margin: 12px 0 0; 
 
 .desc {
     width: auto;
@@ -240,6 +242,7 @@ margin-top: 100px;
     width: 100%;
     height: auto;
 }
+          }
 
 .footer-main-text {
 font-family: League_Gothic;
