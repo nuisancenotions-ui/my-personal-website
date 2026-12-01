@@ -192,3 +192,11 @@ height: 50px;
 background-color: #EEE9FF;
 margin-top: 1000px;
 }
+
+.footer-main-text {
+font-family: League_Gothic;
+font-size: 30px;
+color: #df1833;
+margin-left: 570px;
+padding: 0 10px;
+}

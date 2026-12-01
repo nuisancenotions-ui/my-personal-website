@@ -8,6 +8,33 @@
     src: url(../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf);
 }
 
+@keyframes blurRise {
+    from {
+        opacity: 0;
+        filter: blur(12px);
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
 a {
     cursor: url("assets/magnifying-glass-selected.png"), auto;
 }
@@ -71,6 +98,7 @@ a {
     margin-top: 5px;
     margin-bottom: -30px;
     padding: 0 10px;
+    animation: blurRise 1.2s ease forwards;
 }
 
 .chibi {
@@ -108,6 +136,7 @@ a {
     margin-left: 220px;
     margin-top: 90px;
     z-index: 10;
+    animation: fadeUp 3s ease 0.6s both;
 }
 
 .text-box {
@@ -128,6 +157,7 @@ a {
     padding: 20px;
     letter-spacing: 0.5px;
     margin-top: 15px;
+    animation: blurRise 2s ease forwards;
 }
 
 ::selection {
@@ -187,4 +217,122 @@ font-size: 30px;
 color: #df1833;
 margin-left: 570px;
 padding: 0 10px;
+}
+
+@media (max-width: 1000px) {
+    .greet-a {
+        font-size: clamp(36px, 6vw, 50px);
+        margin: 12px 0 0;
+    }
+
+    .desc {
+        width: auto;
+        max-width: 100%;
+        margin: 12px auto;
+        padding: 12px 18px;
+        font-size: clamp(19px, 2.5vw, 24px);
+        line-height: 1.35;
+    }
+
+    .about {
+        position: relative;
+        width: auto;
+        max-width: 720px;
+        margin: 20px auto;
+        padding: 0 18px;
+        left: auto;
+        top: auto;
+        font-size: clamp(19px, 2.5vw, 24px);
+        line-height: 1.4;
+    }
+
+    .text-box {
+        width: min(800px, 94vw);
+        height: auto;
+        margin: 16px auto;
+        z-index: 0;
+    }
+
+    .text-box > img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .chibi {
+        position: relative;
+        width: min(360px, 75vw);
+        margin: 20px auto 0;
+        left: auto;
+        top: auto;
+        z-index: 2;
+    }
+
+    .irl {
+        position: absolute;
+        width: min(360px, 75vw);
+        margin: 0;
+        left: 50%;
+        top: 0;
+        transform: translateX(-50%);
+        z-index: 1;
+    }
+
+    .chibi img, .irl img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-main {
+        flex-direction: column;
+        justify-content: center;
+        padding: 6px 8px 8px;
+    }
+
+    .header-main-logo {
+        height: 38px;
+        justify-content: center;
+    }
+
+    .header-main-nav {
+        width: 100%;
+        margin: 0;
+    }
+
+    .header-main-nav ul {
+        justify-content: center;
+        gap: 0 5px;
+    }
+
+    .header-main-nav ul li a {
+        font-size: clamp(17px, 4.5vw, 22px);
+        line-height: 34px;
+        padding: 0 4px;
+    }
+
+    .footer-main {
+        min-height: 40px;
+        padding: 7px;
+    }
+
+    .footer-main-text {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 380px) {
+    .header-main-nav ul {
+        gap: 0 2px;
+    }
+
+    .header-main-nav ul li a {
+        font-size: 16px;
+        padding: 0 3px;
+    }
+
+    .gallery-window {
+        height: 700px;
+    }
 }

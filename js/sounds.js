@@ -1,48 +1,86 @@
 
+// =====================================
+// GLOBAL WEBSITE SOUND EFFECTS
+// =====================================
+
+// Load sound files
 const hoverSound = new Audio("sounds/hover.wav");
 const clickSound = new Audio("sounds/select.wav");
 
+// Volume settings
 hoverSound.volume = 0.35;
 clickSound.volume = 0.5;
 
 hoverSound.preload = "auto";
 clickSound.preload = "auto";
 
+// Browser audio permission
 let soundEnabled = false;
 
-function enableSounds() {
+// Enable audio after first user interaction
+document.addEventListener("pointerdown", function() {
     soundEnabled = true;
-}
+}, { once: true });
 
-document.addEventListener("pointerdown", enableSounds, { once: true });
-document.addEventListener("keydown", enableSounds, { once: true });
+document.addEventListener("keydown", function() {
+    soundEnabled = true;
+}, { once: true });
 
-const interactiveElements = document.querySelectorAll(
-    "a, button, input, textarea, select, [role='button'], .clickable, .chibi"
-);
 
-interactiveElements.forEach(element => {
+// =====================================
+// INTERACTIVE ELEMENTS
+// =====================================
 
-    element.addEventListener("mouseenter", () => {
-        if (!soundEnabled) return;
+const interactiveSelector = [
+    "a",
+    "button",
+    "input",
+    "textarea",
+    "select",
+    "[role='button']",
+    ".clickable",
+    ".chibi"
+].join(",");
 
-        hoverSound.currentTime = 0;
 
-        hoverSound.play().catch(error => {
-            console.log("Hover sound error:", error);
-        });
-    });
+// =====================================
+// HOVER SOUND
+// =====================================
 
-    element.addEventListener("click", () => {
-        if (!soundEnabled) return;
+document.addEventListener("pointerover", function(event) {
 
-        clickSound.currentTime = 0;
+    const element = event.target.closest(interactiveSelector);
 
-        clickSound.play().catch(error => {
-            console.log("Click sound error:", error);
-        });
+    if (!element || !soundEnabled) return;
+
+    // Prevent repeated sounds inside the same element
+    if (element.contains(event.relatedTarget)) return;
+
+    hoverSound.currentTime = 0;
+
+    hoverSound.play().catch(function(error) {
+        console.log("Hover sound error:", error);
     });
 
 });
 
-console.log("Sound effects script loaded successfully!");
+
+// =====================================
+// CLICK SOUND
+// =====================================
+
+document.addEventListener("click", function(event) {
+
+    const element = event.target.closest(interactiveSelector);
+
+    if (!element || !soundEnabled) return;
+
+    clickSound.currentTime = 0;
+
+    clickSound.play().catch(function(error) {
+        console.log("Click sound error:", error);
+    });
+
+});
+
+console.log("Global sound effects successfully loaded!");
