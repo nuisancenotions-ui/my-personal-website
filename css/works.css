@@ -539,12 +539,6 @@ fixed;
     pointer-events: none;
 }
 
-/* =========================================================
-   RESPONSIVE LAYOUT — WORKS PAGE
-   These rules only run below 1100px.
-   The original desktop layout above this width is untouched.
-   ========================================================= */
-
 @media (max-width: 1100px) {
     .header-main-nav {
         margin-left: auto;
@@ -871,4 +865,91 @@ fixed;
     .desc { position: relative; top: auto; left: auto; width: auto; margin: -125px 12% 28px; padding: 0; font-size: clamp(16px, 4.2vw, 19px); line-height: 1.3; text-align: center; }
     .footer-main { height: auto; min-height: 40px; margin: 16px 0 0; padding: 7px 5px; }
     .footer-main-text { margin: 0; padding: 0; text-align: center; font-size: 18px; }
+    
+@media (max-width: 600px) { .folder-window { height: 225px; flex-basis: 225px; }}
+
+.folder-buttons {
+    top: 35px;
+    row-gap: 4px;
+}
+
+.folder-button {
+    height: 78px;
+}
+
+#category-title {
+    font-size: clamp(28px, 8vw, 38px);
+    margin: 8px 0;
+    transform: none;
+}
+
+.gallery-window {
+    height: 760px;
+}
+
+.gallery-grid {
+    top: 65px;
+    left: 8%;
+    right: 8%;
+    bottom: 75px;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.project-card {
+    padding: 4%;
+}
+
+.project-card img {
+    top: 9%;
+    left: 10%;
+    width: 80%;
+    height: 78%;
+    object-fit: contain;
+}
+
+.gallery-pagination {
+    right: 8%;
+    bottom: 20px;
+}
+
+.text-box {
+    width: 94vw;
+    height: auto;
+    margin: 16px auto;
+}
+
+.text-box > img {
+    min-height: 150px;
+}
+
+.desc {
+    top: 15px;
+    left: 6%;
+    right: 6%;
+    width: auto;
+    padding: 8px;
+    font-size: 19px;
+    line-height: 1.35;
+}
+
+.preview-modal {
+    padding: 10px;
+}
+
+.preview-box {
+    width: 96vw;
+    max-height: 94vh;
+    padding: 24px 12px 16px;
+}
+
+.preview-box h2 {
+    font-size: 27px;
+    margin: 0 28px 12px;
+}
+
+.preview-box > img, .preview-box video {
+    max-width: 100%;
+    max-height: 65vh;
 }
