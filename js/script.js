@@ -48,9 +48,83 @@ const projects = {
             description: "A version of Teto from the music video 'PPPP'",
             link: ""
         },
+        {
+            title: "Deadplate Persona",
+            image: "assets/illustrations/dppersona.png",
+            description: "A version of myself in the game Deadplate",
+            link: ""
+        },
+        {
+            title: "FNAF 2 Background Study",
+            image: "assets/illustrations/fnaf2-bg.png",
+            description: "Freddy Fazbear location 2",
+            link: ""
+        },
+        {
+            title: "TWOGK Art",
+            image: "assets/illustrations/twogk-art.png",
+            description: "I loved this show so much!",
+            link: ""
+        },
+        {
+            title: "Bini Concept Art",
+            image: "assets/illustrations/bini-character-concept.jpg",
+            description: "Concept art of one of my characters",
+            link: ""
+        },
     ],
 
-    works: [],
+    films: [
+        {
+            title: "EOS Script",
+            image: "assets/film/eos.png",
+            pdf: "assets/film/eos.pdf",
+            type: "pdf",
+            description: "Film script."
+        },
+        {
+            title: "PSD Script",
+            image: "assets/film/psd.png",
+            pdf: "assets/film/psd.pdf",
+            type: "pdf",
+            description: "Film script."
+        },
+        {
+            title: "TT Script",
+            image: "assets/film/tt.png",
+            pdf: "assets/film/tt.pdf",
+            type: "pdf",
+            description: "Film script."
+        },
+        {
+            title: "Commecial Script",
+            image: "assets/film/com.png",
+            pdf: "assets/film/com.pdf",
+            type: "pdf",
+            description: "Film script."
+        },
+        {title: "Cast & Crew Reveal",
+            image: "",
+            video: "assets/film/cast-crew.mp4",
+            type: "video",
+            description: "sob",
+            link: ""
+        },
+        {title: "EOS Trailer",
+            image: "",
+            video: "assets/film/trailer.mp4",
+            type: "video",
+            description: "sob",
+            link: ""
+        },
+        {title: "EOS Trailer",
+            image: "",
+            video: "assets/film/scene13-15.mp4",
+            type: "video",
+            description: "sob",
+            link: ""
+        },
+    ],
     animations: [ 
         {
             title: "Butchers Vanity",
@@ -86,8 +160,50 @@ const projects = {
         }
     ],
     
-    portfolio: [],
-    schoolworks: [],
+    portfolio: [ 
+        {
+            title: "Portfolio",
+            image: "assets/pop-wbg.png",
+            pdf: "assets/illustrations/Low_Interweave Scholarship_Portfolio.pdf",
+            type: "pdf",
+            description: "An original screenplay project."
+        },
+        {
+            title: "Animation Reel",
+            image: "assets/reel.png",
+            video: "assets/animations/animation-showreel.mp4",
+            type: "video",
+            description: "An animation reel I made not too long ago.",
+            link: ""
+        }
+        ],
+
+    schoolworks: [
+        {
+            title: "Commission Cosplay Gala",
+            image: "assets/sw/jv.png",
+            description: "",
+            link: ""
+        },
+        {
+            title: "Commission Cosplay Gala",
+            image: "assets/sw/jvs.png",
+            description: "",
+            link: ""
+        },
+        {
+            title: "Commission Cosplay Gala",
+            image: "assets/sw/c.png",
+            description: "",
+            link: ""
+        },
+        {
+            title: "Commission Cosplay Gala",
+            image: "assets/sw/db.png",
+            description: "",
+            link: ""
+        },
+    ],
     other: []
 };
 
@@ -106,6 +222,7 @@ const modal = document.getElementById("preview-modal");
 const previewTitle = document.getElementById("preview-title");
 const previewImage = document.getElementById("preview-image");
 const previewVideo = document.getElementById("preview-video");
+const previewPDF = document.getElementById("preview-pdf");
 const previewDescription = document.getElementById("preview-description");
 const previewLink = document.getElementById("preview-link");
 const closePreviewButton = document.getElementById("preview-close");
@@ -196,18 +313,30 @@ function openPreview(project) {
     if (project.type === "video") {
 
         previewImage.style.display = "none";
+        previewPDF.style.display = "none";
 
         previewVideo.style.display = "block";
         previewVideo.src = project.video;
         previewVideo.load();
+
+    } else if (project.type === "pdf") {
+
+    previewImage.style.display = "none";
+    previewVideo.style.display = "none";
+    previewVideo.pause();
+
+    previewPDF.style.display = "block";
+    previewPDF.src = project.pdf;
 
     } else {
 
         previewVideo.pause();
         previewVideo.removeAttribute("src");
         previewVideo.load();
+        previewPDF.removeAttribute("src");
 
         previewVideo.style.display = "none";
+        previewPDF.style.display = "none";
 
         previewImage.style.display = "block";
         previewImage.src = project.image;

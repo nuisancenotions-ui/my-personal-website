@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Works</title>
 
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/works.css">
     <link rel="icon"  type="image/x-icon" href="assets/pop.ico">
     <script src="js/sounds.js" defer></script>
+    <script src="js/music.js" defer></script>
 
 <style>
 html {
@@ -48,10 +49,10 @@ cursor: url("assets/magnifying-glass.png"),auto;
     </button>
 
     <button class="folder-button" type="button"
-        data-category="works"
-        aria-label="Works">
+        data-category="films"
+        aria-label="Films">
         <img src="assets/file.png" alt="">
-        <p>Works</p>
+        <p>Films</p>
 
     </button>
 
@@ -123,6 +124,7 @@ cursor: url("assets/magnifying-glass.png"),auto;
             <img id="preview-image" src="" alt="">
             <video id="preview-video" controls>
             </video>
+            <iframe id="preview-pdf"></iframe>
             <p id="preview-description"></p>
             <a id="preview-link" href="#" target="_blank" rel="noopener" hidden>
                 Link to Video
@@ -133,7 +135,7 @@ cursor: url("assets/magnifying-glass.png"),auto;
 
 <div class="text-box">
     <img src="assets/text-box.png" alt="">
-    <p class="desc">This is where all my creative portfolios go.</p>
+    <p class="desc">Welcome to my creative portfolio. Here's where I store my collection of drawings, animations, and other projects. Each piece reflects my passion for storytelling and visual expression. I enjoy playing around with ideas and bringing them to life in my own way. This space also features personal projects and creative experiments that highlight my growth and interests as an artist. I hope you enjoy exploring my work.</p>
 </div>
 
 <footer class="footer-main">
@@ -141,5 +143,9 @@ cursor: url("assets/magnifying-glass.png"),auto;
 </footer>
 
     <script src="js/script.js"></script>
+
+<button id="music-toggle" aria-label="Play background music">
+    ♫
+</button>
 </body>
 </html>

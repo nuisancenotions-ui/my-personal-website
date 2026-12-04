@@ -1,23 +1,14 @@
-
-// =====================================
-// GLOBAL WEBSITE SOUND EFFECTS
-// =====================================
-
-// Load sound files
 const hoverSound = new Audio("sounds/hover.wav");
 const clickSound = new Audio("sounds/select.wav");
 
-// Volume settings
-hoverSound.volume = 0.35;
-clickSound.volume = 0.5;
+hoverSound.volume = 0.1;
+clickSound.volume = 0.1;
 
 hoverSound.preload = "auto";
 clickSound.preload = "auto";
 
-// Browser audio permission
 let soundEnabled = false;
 
-// Enable audio after first user interaction
 document.addEventListener("pointerdown", function() {
     soundEnabled = true;
 }, { once: true });
@@ -27,10 +18,6 @@ document.addEventListener("keydown", function() {
 }, { once: true });
 
 
-// =====================================
-// INTERACTIVE ELEMENTS
-// =====================================
-
 const interactiveSelector = [
     "a",
     "button",
@@ -39,13 +26,14 @@ const interactiveSelector = [
     "select",
     "[role='button']",
     ".clickable",
-    ".chibi"
+    ".chibi",
+    ".experience",
+    ".experience2",
+    ".skillset",
+    ".elementary",
+    ".highschool"
 ].join(",");
 
-
-// =====================================
-// HOVER SOUND
-// =====================================
 
 document.addEventListener("pointerover", function(event) {
 
@@ -53,7 +41,6 @@ document.addEventListener("pointerover", function(event) {
 
     if (!element || !soundEnabled) return;
 
-    // Prevent repeated sounds inside the same element
     if (element.contains(event.relatedTarget)) return;
 
     hoverSound.currentTime = 0;
@@ -63,11 +50,6 @@ document.addEventListener("pointerover", function(event) {
     });
 
 });
-
-
-// =====================================
-// CLICK SOUND
-// =====================================
 
 document.addEventListener("click", function(event) {
 

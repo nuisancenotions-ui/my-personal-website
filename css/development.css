@@ -13,6 +13,46 @@ a {
 }
 
 
+/* BACKGROUND MUSIC BUTTON */
+
+#music-toggle {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    border: 1px solid #B2AEDC;
+    border-radius: 50%;
+
+    background-color: #EEE9FF;
+    color: #df1833;
+
+    font-family: League_Gothic;
+    font-size: 27px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    z-index: 9999;
+
+    transition: transform 0.25s ease,
+                background-color 0.25s ease;
+}
+
+#music-toggle:hover {
+    transform: scale(1.12);
+    background-color: #B2AEDC;
+}
+
+#music-toggle.muted {
+    opacity: 0.55;
+}
+
+
 .header-main {
     width: 100%;
     height: 50px;
@@ -112,6 +152,11 @@ a {
     width: 550px
 }
 
+.experience:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.12);
+}
+
 .experience2 {
     position: absolute; 
     top: 380px;
@@ -123,6 +168,11 @@ a {
     width: 550px
 }
 
+.experience2:hover {
+    transform: translateY(-6px);
+    filter: brightness(1.12);
+}
+
 .skillset {
     position: absolute; 
     top: 680px;
@@ -132,6 +182,11 @@ a {
 .skillset img {
     object-fit: contain;
     width: 550px
+}
+
+.skillset:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.12);
 }
 
 ::selection {
@@ -278,4 +333,186 @@ font-size: 30px;
 color: #df1833;
 margin-left: 570px;
 padding: 0 10px;
+}
+
+/* =========================================================
+   RESPONSIVE LAYOUT — DEVELOPMENT PAGE
+   These rules only run below 1100px.
+   The original desktop layout above this width is untouched.
+   ========================================================= */
+
+@media (max-width: 1100px) {
+    .header-main-nav {
+        margin-left: auto;
+        width: auto;
+    }
+
+    .header-main-nav ul {
+        margin-left: 0;
+        display: flex;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 0 8px;
+    }
+
+    .header-main-nav ul li {
+        float: none;
+        margin-right: 8px;
+    }
+
+    .header-main-nav ul li a {
+        font-size: clamp(20px, 2.6vw, 30px);
+        padding: 0 6px;
+    }
+
+    .playbutton, .film {
+        position: relative;
+        top: auto;
+        left: auto;
+        display: inline-block;
+        width: clamp(75px, 12vw, 120px);
+        margin: 10px 12px 0;
+        vertical-align: middle;
+    }
+
+    .awards {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(1000px, 96vw);
+        margin: 18px auto 0;
+    }
+
+    .awards img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .awards-title {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(800px, 88vw);
+        margin: -5px auto 20px;
+    }
+
+    .awards-title img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .experience, .experience2, .skillset {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: min(550px, 86vw);
+        margin: 18px auto;
+    }
+
+    .experience img, .experience2 img, .skillset img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .footer-main {
+        height: auto;
+        min-height: 50px;
+        margin-top: 40px;
+        padding: 8px;
+    }
+
+    .footer-main-text {
+        margin: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-main {
+        height: auto;
+        min-height: 50px;
+        flex-direction: column;
+        align-items: center;
+        padding: 6px 8px;
+    }
+
+    .header-main-logo {
+        height: 38px;
+        justify-content: center;
+    }
+
+    .header-main-nav {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .header-main-nav ul {
+        justify-content: center;
+        padding: 0;
+        gap: 0 3px;
+    }
+
+    .header-main-nav ul li {
+        margin: 0;
+    }
+
+    .header-main-nav ul li a {
+        font-size: clamp(16px, 4.2vw, 21px);
+        line-height: 32px;
+        padding: 0 4px;
+    }
+
+    .playbutton, .film {
+        width: clamp(60px, 17vw, 90px);
+        margin: 8px 8px 0;
+    }
+
+    .awards {
+        width: 98%;
+        margin-top: 12px;
+    }
+
+    .awards-title {
+        width: 92%;
+        margin-bottom: 12px;
+    }
+
+    .experience, .experience2, .skillset {
+        width: 94%;
+        margin: 14px auto;
+    }
+
+    .footer-main {
+        margin-top: 24px;
+    }
+
+    .footer-main-text {
+        font-size: 19px;
+    }
+}
+
+
+/* PHONE LAYOUT CORRECTIONS */
+@media (max-width: 600px) {
+    html, body { width: 100%; overflow-x: hidden; }
+    .header-main { height: auto; min-height: 0; padding: 7px 8px 5px; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+    .header-main-logo { height: 34px; justify-content: center; }
+    .header-main-logo img { height: 34px; width: auto; }
+    .header-main-nav { width: 100%; height: auto; margin: 0; }
+    .header-main-nav ul { display: flex; justify-content: center; align-items: center; flex-wrap: nowrap; gap: clamp(2px, 1.2vw, 7px); margin: 0; padding: 0; }
+    .header-main-nav ul li { float: none; margin: 0; }
+    .header-main-nav ul li a { display: block; padding: 0 3px; font-size: clamp(15px, 4.1vw, 19px); line-height: 29px; white-space: nowrap; }
+    .playbutton, .film { position: relative; top: auto; left: auto; display: inline-block; vertical-align: middle; width: clamp(55px, 16vw, 76px); margin: 10px 8px 0; }
+    .awards { position: relative; top: auto; left: auto; width: calc(100% - 12px); margin: 12px auto 0; }
+    .awards img { display: block; width: 100%; height: auto; object-fit: contain; }
+    .awards-title { position: relative; top: auto; left: auto; width: calc(100% - 22px); margin: -2px auto 14px; }
+    .awards-title img { display: block; width: 100%; height: auto; }
+    .experience, .experience2, .skillset { position: relative; top: auto; left: auto; width: calc(100% - 20px); margin: 14px auto; }
+    .experience img, .experience2 img, .skillset img { display: block; width: 100%; height: auto; }
+    .footer-main { height: auto; min-height: 40px; margin: 18px 0 0; padding: 7px 5px; }
+    .footer-main-text { margin: 0; padding: 0; text-align: center; font-size: 18px; }
 }
